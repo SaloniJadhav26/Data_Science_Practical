@@ -1,0 +1,23 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
+
+sales=[2000 , 4000 , 3500]
+
+mean = np.mean(sales)
+median = np.median(sales)
+mode = stats.mode(sales , keepdims = False).mode
+
+print("Mean = " ,round(mean,2) )
+print("median = " , median)
+print("mode = " , mode)
+
+names = ["Jan" , "Feb" , "March"]
+
+plt.bar(names , sales , edgecolor = "black")
+
+plt.xlabel("Names")
+plt.ylabel("Sales")
+plt.title("Monthly Sales")
+
+plt.show()
