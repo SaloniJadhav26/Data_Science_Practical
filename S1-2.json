@@ -1,0 +1,17 @@
+[
+    {
+        "Name": "Saloni",
+        "Department": "IT",
+        "Salary": 48000
+    },
+    {
+        "Name":"Bhumika",
+        "Department":"tax",
+        "Salary": 40000
+    },
+    {
+        "Name":"Pranav",
+        "Department":"HR",
+        "Salary":45000
+    }
+]

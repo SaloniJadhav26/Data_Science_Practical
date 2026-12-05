@@ -1,0 +1,25 @@
+[
+    {
+        "Name": "Saloni",
+        "Age": 22,
+        "Gender":"Female"
+    },
+
+    {
+        "Name": "Ram",
+        "Age": 25,
+        "Gender":"Male"
+    },
+
+    {
+        "Name": "Sai",
+        "Age": null,
+        "Gender":"Female"
+    },
+    
+    {
+        "Name": "Raj",
+        "Age": 28,
+        "Gender":"Male"
+    }    
+]
