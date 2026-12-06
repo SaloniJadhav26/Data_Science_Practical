@@ -1,5 +1,4 @@
-# Write a Python program to calculate the five-number summary (minimum, Q1, median, Q3
-# and maximum) of a dataset and represent it using a boxplot.
+# Write a Python program to calculate the five-number summary (minimum, Q1, median, Q3 and maximum) of a dataset and represent it using a boxplot.
 
 import numpy as np
 import matplotlib.pyplot as plt
