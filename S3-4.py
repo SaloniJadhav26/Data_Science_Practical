@@ -1,5 +1,4 @@
-#Write a Python program to calculate the variance and standard deviation of student marks
-#and visualize the distribution using a histogram.
+#Write a Python program to calculate the variance and standard deviation of student marks and visualize the distribution using a histogram.
 
 import numpy as np
 import matplotlib.pyplot as plt
