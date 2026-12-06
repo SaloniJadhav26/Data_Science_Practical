@@ -1,5 +1,4 @@
-#To calculate the minimum, maximum and range of 
-#employee salaries and display the data using a boxplot.
+#To calculate the minimum, maximum and range of employee salaries and display the data using a boxplot.
 
 import numpy as np
 import matplotlib.pyplot as plt
