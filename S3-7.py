@@ -10,6 +10,7 @@ mean = np.mean(sales)
 median = np.median(sales)
 mode = stats.mode(sales , keepdims = False).mode
 
+#round a number with 2 decimal eg: 123.555555  -> 123.55
 print("Mean = " ,round(mean,2) )
 print("median = " , median)
 print("mode = " , mode)
