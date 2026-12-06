@@ -1,6 +1,5 @@
-# Write a Python program to calculate the mean, median and mode of monthly sales and
-compare them using a bar chart.
-
+# Write a Python program to calculate the mean, median and mode of monthly sales and compare them using a bar chart.
+ 
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
