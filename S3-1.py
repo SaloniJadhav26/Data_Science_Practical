@@ -1,3 +1,6 @@
+#Write a Python program to calculate the mean, median and mode of student marks and
+visualize the results using a histogram.
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
